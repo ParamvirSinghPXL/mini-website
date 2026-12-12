@@ -10,4 +10,4 @@ Mijn mini-website met een werkveldbezoek en een portfolio, in de stijl van mijn 
   
 ## Live website
 
-Live website: [Bekijk mijn mini-website](https://jouwgebruikersnaam.github.io/naam-van-je-repository)
+Live website: [Bekijk mijn mini-website](https://paramvirsinghpxl.github.io/mini-website/)
