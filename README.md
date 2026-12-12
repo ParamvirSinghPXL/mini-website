@@ -7,3 +7,7 @@ Mijn mini-website met een werkveldbezoek en een portfolio, in de stijl van mijn 
 - Home (`index.html`)
 - Werkveldbezoek (`werkveldbezoek.html`)
 - Portfolio (`portfolio.html`)
+  
+## Live website
+
+(hier komt je live link, bv. https://jouwgebruikersnaam.github.io/naam-van-je-repository)
