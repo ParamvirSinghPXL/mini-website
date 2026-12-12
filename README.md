@@ -1,5 +1,9 @@
-# Mini-website
+# Mini-website Paramvir Singh
 
-Mijn mini-website met een werkveldbezoek en een portfolio.
+Mijn mini-website met een werkveldbezoek en een portfolio, in de stijl van mijn visitekaartje (zwart, rood en wit, met het lettertype Anton).
 
-Live website: (hier komt later de link)
+## Pagina's
+
+- Home (`index.html`)
+- Werkveldbezoek (`werkveldbezoek.html`)
+- Portfolio (`portfolio.html`)
